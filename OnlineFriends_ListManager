@@ -1,0 +1,19 @@
+Friends={""}
+print("Welcome To The OnlineFriends Manager!")
+while True:
+    i=str(input("Choose a choice: 1 Add, 2 Remove, 3 Read All, or 4 Check for Friend"))
+    if i == "1":
+        x=str(input("Who do you want to add?"))
+        Friends.add(x)
+        print("Friend has been added.")
+    elif i == "2":
+        y=str(input("Who do you want to remove?"))
+        Friends.discard(y)
+    elif i == "3":
+        print(Friends)
+    elif i == "4":
+        z=str(input("Who do you want to check in the list?"))
+        if z in Friends:
+            print("You have them in your list!")
+        else:
+            print("They aren't in your list!")
